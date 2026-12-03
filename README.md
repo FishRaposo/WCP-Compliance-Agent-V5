@@ -249,3 +249,6 @@ README, `docs/planning/v5-known-gaps.md`, and the operational documents above.
 ## License
 
 MIT
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
