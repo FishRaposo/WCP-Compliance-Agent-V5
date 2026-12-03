@@ -1,5 +1,20 @@
 # WCP Compliance Agent V5
 
+**WH-347 payroll compliance where deterministic checks decide and the model only explains.**
+
+Certified payroll is a legal filing with a weekly deadline, and an LLM that "looks right" is not a defence. Five services extract the payroll, run deterministic rule checks, synthesise a verdict, score trust and persist an audited record — with wage coverage no check can verify routed to a human instead of an approval.
+
+[**Live demo**](https://fishraposo.github.io/wcp-demo/)
+
+## What you get
+
+- Deterministic rule checks decide; the LLM explains the audit record
+- Five services with request and trace IDs carried across boundaries
+- Trust scoring and human review for what the checks cannot verify
+- Audited persistence of every verdict
+- Static demo build runs with no backend, no keys and no network
+
+---
 **Five-service WH-347 payroll compliance platform: deterministic validation decides, the LLM explains.**
 
 **At a glance.** Payroll data moves through extraction, deterministic rule checks, verdict synthesis, trust scoring and audited persistence, with request and trace IDs carried across service boundaries. The model never writes the decision: wage coverage no check can verify goes to a human review instead of an approval. Open it in a browser: **[fishraposo.github.io/wcp-demo](https://fishraposo.github.io/wcp-demo/)** — the mock layer is in-process, so the whole dashboard ships as static files. No backend, no keys, no network. To run it locally: `pnpm install --frozen-lockfile && pnpm demo:ui`. Evidence and limits: [portfolio-verification.md](docs/portfolio-verification.md). Personal open-source build: no hosted deployment, no client use.
