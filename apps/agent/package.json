@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@hono/node-server": "^2.1.6",
-    "hono": "^4.13.16",
+    "hono": "^4.13.26",
     "zod": "^4.6.6",
     "ai": "^6.0.323",
     "@ai-sdk/openai": "^3.0.131",
